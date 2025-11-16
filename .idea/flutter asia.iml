@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<module type="JAVA_MODULE" version="4">
+  <component name="NewModuleRootManager" inherit-compiler-output="true">
+    <exclude-output />
+    <content url="file://$MODULE_DIR$">
+      <excludeFolder url="file://$MODULE_DIR$/CURRENCY CONVERTER APP/.dart_tool" />
+      <excludeFolder url="file://$MODULE_DIR$/CURRENCY CONVERTER APP/.pub" />
+      <excludeFolder url="file://$MODULE_DIR$/CURRENCY CONVERTER APP/build" />
+      <excludeFolder url="file://$MODULE_DIR$/shop app/.dart_tool" />
+      <excludeFolder url="file://$MODULE_DIR$/shop app/.pub" />
+      <excludeFolder url="file://$MODULE_DIR$/shop app/build" />
+      <excludeFolder url="file://$MODULE_DIR$/weather app/.dart_tool" />
+      <excludeFolder url="file://$MODULE_DIR$/weather app/.pub" />
+      <excludeFolder url="file://$MODULE_DIR$/weather app/build" />
+    </content>
+    <orderEntry type="inheritedJdk" />
+    <orderEntry type="sourceFolder" forTests="false" />
+  </component>
+</module>
